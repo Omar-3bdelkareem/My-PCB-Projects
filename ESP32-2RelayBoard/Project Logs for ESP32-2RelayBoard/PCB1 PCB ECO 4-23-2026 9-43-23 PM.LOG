@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=+5 Pin=PS1-4
+Removed Pin From Net: NetName=GND Pin=R9-2
+Change Component Footprint: Designator=J1 Old Footprint=TE NC6-P108-02 New Footprint=CUI PJ-102AH
+Change Component Comment : Designator=J1 Old Comment=NC6-P108-02 New Comment=PJ-102AH
+Change component parameters: Designator = "J1" ("J1"); Footprint = "TE NC6-P108-02"; UniqueID = "\HJNVDTKY" ("\HJNVDTKY")
+Change component parameters (AddParameter): Name = "Actual Diameter"; Value = "0.079" (2.00mm ID), 0.256" (6.50mm OD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.cuidevices.com/product/resource/digikeypdf/pj-102ah.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "DigiKey Link"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "//digikey.com/product-detail/en/cui-devices/PJ-102AH/CP-102AH-ND/408448"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Connector Type"; Value = "Jack"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current Rating (Amps)"; Value = "5A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Industry Recognized Mating Diameter"; Value = "2.00mm ID (0.079"), 5.50mm OD (0.217")"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Internal Switch(s)"; Value = "Single Switch, Normally Closed"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LastUpdated"; Value = "12/16/2019 7:01:27 PM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lifecycle Status"; Value = "0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "CUI Devices"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Material Flammability Rating"; Value = "UL94 V-0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mating Length/Depth"; Value = "0.354" (9.00mm)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Minimum Order"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Type"; Value = "Through Hole, Right Angle"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Positions/Contacts"; Value = "2 Conductors, 3 Contacts"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tray"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "PJ-102AH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "0.76"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "-"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Shielding"; Value = "Unshielded"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "CP-102AH-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Rated"; Value = "24VDC"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=J1-3
+Change Net Name : Old Net Name=+5 New Net Name=+9
+Added Member To Class: ClassName=Sheet1 Member=Component J4 B3B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet1 Member=Component C2 =VALUE
+Added Member To Class: ClassName=Sheet1 Member=Component C3 =VALUE
+Added Member To Class: ClassName=Sheet1 Member=Component C4 =VALUE
+Added Member To Class: ClassName=Sheet1 Member=Component D1 1N4007FLTR
+Added Member To Class: ClassName=Sheet1 Member=Component D2 1N4007FLTR
+Added Member To Class: ClassName=Sheet1 Member=Component IC1 AP2114HA-3.3TRG1
+Added Member To Class: ClassName=Sheet1 Member=Component J1 PJ-102AH
+Added Member To Class: ClassName=Sheet1 Member=Component J2 NC6-P108-02
+Added Member To Class: ClassName=Sheet1 Member=Component J3 NC6-P108-02
+Added Member To Class: ClassName=Sheet1 Member=Component J5 B6B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet1 Member=Component Q1 2N3904
+Added Member To Class: ClassName=Sheet1 Member=Component Q2 2N3904
+Added Member To Class: ClassName=Sheet1 Member=Component R1 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R2 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R3 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R4 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R5 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R6 10 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R7 1 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component R8 1 kOhms
+Added Member To Class: ClassName=Sheet1 Member=Component RELAY1 SRD-12VDC-SL-C
+Added Member To Class: ClassName=Sheet1 Member=Component RELAY2 SRD-12VDC-SL-C
+Added Member To Class: ClassName=Sheet1 Member=Component U1 ESP32-WROOM-32
